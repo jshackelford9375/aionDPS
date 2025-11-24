@@ -1,0 +1,8 @@
+# Core dependencies for screen capture and OCR
+pillow>=10.0.0
+mss>=9.0.1
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+
+# Optional dependencies for advanced features:
+# pyperclip>=1.8.2  # For clipboard monitoring
